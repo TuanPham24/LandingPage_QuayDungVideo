@@ -34,3 +34,6 @@ S11 Trang cảm ơn (thông báo xác nhận của Google Form) · S12 Footer.
 ## Biến môi trường
 
 `NEXT_PUBLIC_SITE_URL`: tên miền thật của trang (ví dụ `https://ten-mien.vn`), dùng cho ảnh xem trước khi chia sẻ link và SEO.
+Khi chưa đặt, bản build trên Vercel tự dùng tên miền production của Vercel (`VERCEL_PROJECT_PRODUCTION_URL`).
+
+Trang đang chạy: <https://landing-page-quay-dung-video.vercel.app>

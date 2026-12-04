@@ -18,8 +18,10 @@ const oswald = Oswald({
   display: "swap",
 });
 
-// ⚑ Set NEXT_PUBLIC_SITE_URL to the production domain before publishing (not supplied yet).
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+// Absolute base for Open Graph / canonical URLs. Order: NEXT_PUBLIC_SITE_URL (real domain, ⚑ not supplied yet)
+// → Vercel's production domain (set automatically at build time on Vercel) → localhost for local dev.
+const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || (vercelUrl ? `https://${vercelUrl}` : "http://localhost:3000");
 
 const title = "Khóa Quay – Dựng video bán hàng bằng điện thoại | VTV Nam Bộ · VSCN";
 const description =
