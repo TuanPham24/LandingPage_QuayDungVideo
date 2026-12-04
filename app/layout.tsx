@@ -51,9 +51,10 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/images/course/og-quay-dung-video.jpg",
+        url: "/images/course/og-quay-dung-video-1200x630.jpg",
         width: 1200,
-        height: 849,
+        height: 630,
+        type: "image/jpeg",
         alt: "Khóa đào tạo Quay – Dựng video bán hàng bằng điện thoại — VTV Nam Bộ, VSCN",
       },
     ],
@@ -62,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/images/course/og-quay-dung-video.jpg"],
+    images: ["/images/course/og-quay-dung-video-1200x630.jpg"],
   },
   robots: { index: true, follow: true },
 };
