@@ -7,6 +7,14 @@ Nội dung theo script "LandingPage_04_QuayDungVideoBanHangBangDienThoai.docx" (
 chia sẻ lấy từ profile "PRO FILE QUAY DUNG VIDEO.pdf" (khóa này chưa có poster). Các mục đánh dấu `// ⚑` trong mã
 nguồn đang chờ khách hàng cung cấp.
 
+## Giao diện toàn trang
+
+Chụp từ bản đang chạy trên Vercel (ngày 07/12/2026).
+
+| Máy tính (1440px) | Điện thoại (390px) |
+| --- | --- |
+| <img src="docs/screenshots/full-page-desktop.jpg" alt="Giao diện toàn trang trên máy tính" width="480"> | <img src="docs/screenshots/full-page-mobile.jpg" alt="Giao diện toàn trang trên điện thoại" width="200"> |
+
 ## Chạy thử
 
 ```bash
